@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echelon Lite – Echelon Labs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="Echelon Labs logo" /></a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#tiers">Products</a>
+                <a href="index.html#compare">Compare</a>
+                <a href="index.html#contact">Contact</a>
+                <button class="theme-toggle" aria-label="Toggle theme"><span>🌙</span></button>
+            </div>
+        </nav>
+        <section class="tier-hero lite">
+            <div class="hero-content slide-up">
+                <h1>Echelon&nbsp;Lite</h1>
+                <p>Kick‑start your reselling journey with clean, consistent scraping at an accessible entry point.</p>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="tier-detail">
+            <div class="content">
+                <h2>What’s included</h2>
+                <ul>
+                    <li>Lightweight scraping engine that runs anywhere</li>
+                    <li>Minimal configuration – start in minutes</li>
+                    <li>Perfect for hobbyists and newcomers</li>
+                    <li>Three free runs to test before purchasing</li>
+                </ul>
+                <h3>Pricing</h3>
+                <p>Echelon Lite is free to try for three runs. Unlock unlimited access for just <strong>£10</strong>.</p>
+                <div class="purchase-section">
+                    <p><strong>Free download:</strong> Get your trial script now.</p>
+                    <!-- Direct link for trial version remains available so users can test the basic script -->
+                    <a href="downloads/ebaydeals_gaming.py" class="download-link">Download Trial</a>
+                    <p style="margin-top:1.5rem;">
+                        <strong>After you unlock unlimited access,</strong> the tool runs entirely locally on your machine. No extra fees, no server costs — you just need Python installed, and the script’s instructions guide you every step of the way.
+                    </p>
+                    <p style="margin-top:2rem;"><strong>Ready to unlock unlimited access?</strong></p>
+                    <!-- PayPal button will trigger payment and reveal the generated download link -->
+                    <div data-paypal-price="10" data-download-id="lite-download" class="paypal-button-container"></div>
+                    <a id="lite-download" class="download-link hidden" href="#">Download Full Script</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Echelon Labs. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

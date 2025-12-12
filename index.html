@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echelon Labs</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- PayPal SDK loaded lazily in tier pages -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="Echelon Labs logo" /></a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#tiers">Products</a>
+                <a href="#compare">Compare</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" aria-label="Toggle theme"><span>🌙</span></button>
+            </div>
+        </nav>
+        <section class="hero" id="home">
+            <div class="hero-content slide-up">
+                <!-- Removed hero image for a cleaner look -->
+                <h1>Empower&nbsp;Your&nbsp;Reselling&nbsp;Business</h1>
+                <p class="hero-description">Precision tools engineered for solo resellers who demand elite performance.</p>
+                <!-- Dynamic quote will be injected here by script.js -->
+                <p id="quote" class="hero-quote"></p>
+                <a href="#tiers" class="cta-button">Discover Our Tiers</a>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- Tier cards -->
+        <section class="tiers" id="tiers">
+            <h2 class="section-title slide-up">Our Product Tiers</h2>
+            <div class="card-container">
+                <div class="tier-card slide-up">
+                    <h3>Echelon&nbsp;Lite</h3>
+                    <p>Clean &amp; consistent scraping with an easy learning curve. Perfect for starting your reselling journey.</p>
+                    <ul>
+                        <li>Lightweight engine, minimal overhead</li>
+                        <li>3 free runs included</li>
+                        <!-- Price removed on overview to encourage exploration -->
+                    </ul>
+                    <a href="lite.html" class="button">Learn More</a>
+                </div>
+                <div class="tier-card slide-up">
+                    <h3>Echelon&nbsp;Core</h3>
+                    <p>Reliable, modern scraping with intelligent filtering for serious resellers.</p>
+                    <ul>
+                        <li>Improved accuracy &amp; fallback logic</li>
+                        <li>Anti‑reseller filtering built in</li>
+                        <!-- Price removed on overview to encourage exploration -->
+                    </ul>
+                    <a href="core.html" class="button">Learn More</a>
+                </div>
+                <div class="tier-card slide-up">
+                    <h3>Echelon&nbsp;Pro</h3>
+                    <p>High‑consistency scraping ideal for scale and sustained profitability.</p>
+                    <ul>
+                        <li>Normalized parsing layer</li>
+                        <li>Enhanced resilience to layout variations</li>
+                        <!-- Price removed on overview to encourage exploration -->
+                    </ul>
+                    <a href="pro.html" class="button">Learn More</a>
+                </div>
+                <div class="tier-card slide-up">
+                <h3>Echelon&nbsp;X</h3>
+                    <p>Elite sniping engine with deep fallback. Unrestricted power for those who know how to wield it responsibly.</p>
+                    <ul>
+                        <li>Deep fallback tree &amp; precision fingerprinting</li>
+                        <li>Business‑seller &amp; high‑feedback filters</li>
+                        <li>Extremely effective — misuse can impact platform health</li>
+                        <!-- Price removed on overview to encourage exploration -->
+                    </ul>
+                    <a href="x.html" class="button">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compare section -->
+        <section class="compare" id="compare">
+            <h2 class="section-title slide-up">Compare Our Tiers</h2>
+            <div class="comparison-table-wrapper slide-up">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Lite</th>
+                            <th>Core</th>
+                            <th>Pro</th>
+                            <th>X</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Performance</td>
+                            <td>•</td>
+                            <td>••</td>
+                            <td>•••</td>
+                            <td>••••</td>
+                        </tr>
+                        <tr>
+                            <td>Fallback depth</td>
+                            <td>Basic</td>
+                            <td>Moderate</td>
+                            <td>Enhanced</td>
+                            <td>Elite</td>
+                        </tr>
+                        <tr>
+                            <td>Sniping heuristics</td>
+                            <td>None</td>
+                            <td>Limited</td>
+                            <td>Moderate</td>
+                            <td>Full</td>
+                        </tr>
+                        <tr>
+                            <td>Access</td>
+                            <td>Public</td>
+                            <td>Public</td>
+                            <td>Public</td>
+                            <td>Public / Unstable</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <!-- How it works section -->
+        <section class="how-it-works">
+            <h2 class="section-title slide-up">How It Works</h2>
+            <p class="slide-up">Running our tools is completely free – you just need Python installed on your own computer. Each script comes as a <code>.py</code> file with clear instructions included so you can run it locally without extra costs. Your one‑time purchase unlocks unlimited usage.</p>
+        </section>
+
+        <!-- Contact section -->
+        <section class="contact" id="contact">
+            <h2 class="section-title slide-up">Get in Touch</h2>
+            <p class="slide-up">Questions or custom requirements? Email us at <a href="mailto:support@echelonlabs.io">support@echelonlabs.io</a>.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Echelon Labs. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

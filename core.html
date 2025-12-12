@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echelon Core – Echelon Labs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="assets/logo.png" alt="Echelon Labs logo" /></a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#tiers">Products</a>
+                <a href="index.html#compare">Compare</a>
+                <a href="index.html#contact">Contact</a>
+                <button class="theme-toggle" aria-label="Toggle theme"><span>🌙</span></button>
+            </div>
+        </nav>
+        <section class="tier-hero core">
+            <div class="hero-content slide-up">
+                <h1>Echelon&nbsp;Core</h1>
+                <p>A step up for dedicated resellers. Modernized scraping with smart filtering and improved fallback.</p>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="tier-detail">
+            <div class="content">
+                <h2>What’s included</h2>
+                <ul>
+                    <li>Improved accuracy with deeper fallback handling</li>
+                    <li>Anti‑reseller filtering to avoid wasted time</li>
+                    <li>Enriched spec extraction for smarter decisions</li>
+                    <li>Seamless cross‑platform performance</li>
+                </ul>
+                <h3>Pricing</h3>
+                <p>Echelon Core unlocks powerful filtering and deeper resilience for <strong>£20</strong>.</p>
+                <div class="purchase-section">
+                    <p><strong>Free download:</strong> Try the basic script for three runs.</p>
+                    <!-- Trial version link lets newcomers explore without commitment -->
+                    <a href="downloads/ebaydeals_gaming.py" class="download-link">Download Trial</a>
+                    <p style="margin-top:1.5rem;">
+                        Once unlocked, Echelon&nbsp;Core runs completely free on your own machine. You only need Python installed, and the .py file comes with instructions so you can run it locally without any extra costs.
+                    </p>
+                    <p style="margin-top:2rem;"><strong>Unlock the full engine:</strong></p>
+                    <!-- PayPal button triggers payment, after which the script link will be generated and revealed below -->
+                    <div data-paypal-price="20" data-download-id="core-download" class="paypal-button-container"></div>
+                    <a id="core-download" class="download-link hidden" href="#">Download Full Script</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Echelon Labs. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
